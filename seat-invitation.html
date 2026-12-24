@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090a0c" />
+    <meta name="description" content="Inside Seat Invitation: product decisions and engineering case studies on concurrency, offline check-in, and modular event flows." />
+    <title>Seat Invitation — Project & Case Studies | Shady Mohamed</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23111214'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='monospace' font-size='20' fill='%23f1efe8'%3ESM%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="project-page">
+    <div class="noise" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="nav shell">
+      <a class="brand" href="./index.html" aria-label="Back to portfolio">
+        <span class="brand-mark">SM</span><span>Shady Mohamed</span>
+      </a>
+      <nav class="nav-links" aria-label="Project navigation">
+        <a href="./index.html#work">Portfolio</a>
+        <a href="#case-studies">Case studies</a>
+        <a href="#project-links">Project links</a>
+      </nav>
+      <a class="nav-status" href="https://seat-invitation.vercel.app" target="_blank" rel="noreferrer">
+        <span></span> Live product
+      </a>
+    </header>
+
+    <main id="top">
+      <section class="project-hero shell">
+        <a class="back-link" href="./index.html#work">← Back to portfolio</a>
+        <div class="project-hero-grid">
+          <div class="project-hero-copy reveal">
+            <p class="eyebrow"><span>02</span> Product engineering · Ongoing</p>
+            <h1>Seat<br><em>Invitation.</em></h1>
+            <p class="project-lede">An event platform for the people behind a gathering: guests, organizers, venues, and the team at the door.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#case-studies">Read the case studies <span>↓</span></a>
+              <a class="text-link" href="https://seat-invitation.vercel.app" target="_blank" rel="noreferrer">Open the live product <span>↗</span></a>
+            </div>
+          </div>
+          <div class="project-orbit reveal" aria-label="Illustration of the event product's guest, host, and door-team journeys">
+            <div class="orbit-ring ring-one"></div><div class="orbit-ring ring-two"></div>
+            <div class="orbit-center">ONE<br>EVENT</div>
+            <span class="orbit-label guest-label">GUEST <small>Invite · reply</small></span>
+            <span class="orbit-label host-label">ORGANIZER <small>Plan · manage</small></span>
+            <span class="orbit-label door-label">DOOR TEAM <small>Find · check in</small></span>
+            <i class="orbit-dot dot-one"></i><i class="orbit-dot dot-two"></i><i class="orbit-dot dot-three"></i>
+          </div>
+        </div>
+        <div class="project-facts">
+          <div><span>Role</span><strong>Product builder</strong></div>
+          <div><span>Product</span><strong>Event management</strong></div>
+          <div><span>Stack</span><strong>Next.js · React · TypeScript</strong></div>
+          <div><span>Also built with</span><strong>PostgreSQL · Vitest · Playwright</strong></div>
+        </div>
+      </section>
+
+      <section class="project-context shell reveal">
+        <div><p class="eyebrow">The product idea</p><h2>Make event tools fit<br><em>the event—not the other way around.</em></h2></div>
+        <div class="context-copy">
+          <p>Some hosts need one shared invitation and an RSVP. Others need a hall map, guest seating, meal choices, and door check-in. Seat Invitation is designed to let each event use the capabilities it actually needs.</p>
+          <p>Guests can respond without creating an account. Organizers manage their event in a dedicated workspace. Door teams get a focused check-in flow for event night.</p>
+          <div class="capability-row"><span>English + Arabic</span><span>Full RTL support</span><span>Optional seating</span><span>Offline-ready door flow</span></div>
+        </div>
+      </section>
+
+      <section class="case-list shell" id="case-studies">
+        <div class="case-list-heading reveal">
+          <p class="eyebrow"><span>02</span> Engineering case studies</p>
+          <h2>Real constraints.<br><em>Specific decisions.</em></h2>
+          <p>These are deeper stories from this project—not separate projects, and not a list of features labeled as case studies.</p>
+        </div>
+
+        <article class="project-case reveal" id="booking-integrity">
+          <div class="case-heading">
+            <span class="case-count">01 / CONCURRENCY</span>
+            <h3>One seat.<br><em>One confirmed guest.</em></h3>
+            <div class="case-tags"><span>Booking</span><span>Race conditions</span><span>PostgreSQL</span></div>
+          </div>
+          <div class="case-story">
+            <section><h4>Context</h4><p>When guests choose seats at the same time, two screens can both show the same seat as free. A visual availability check alone cannot safely decide who gets it.</p></section>
+            <section><h4>Constraint</h4><p>The flow needs to feel responsive, while preventing two successful bookings for a single seat during concurrent requests.</p></section>
+            <section><h4>Decision</h4><p>Temporarily hold a selection, then perform confirmation and booking atomically. The server-side booking operation—not the guest’s earlier screen state—is the authority.</p></section>
+            <section><h4>Evidence</h4><p>The repository documents a 24-way concurrency proof for seat booking. That is the verification evidence; no production adoption or performance result is implied.</p></section>
+            <div class="case-proof"><span>THE INVARIANT</span><strong>One seat → at most one confirmed booking</strong><div class="seat-proof-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b>HELD</b></div></div>
+          </div>
+        </article>
+
+        <article class="project-case reveal" id="door-resilience">
+          <div class="case-heading">
+            <span class="case-count">02 / RESILIENCE</span>
+            <h3>Check-in for<br><em>the real event night.</em></h3>
+            <div class="case-tags"><span>Offline outbox</span><span>QR</span><span>Door operations</span></div>
+          </div>
+          <div class="case-story">
+            <section><h4>Context</h4><p>Guests arrive in a rush. The door team needs to find a person and record entry without navigating the organizer’s entire planning workspace.</p></section>
+            <section><h4>Constraint</h4><p>Connectivity can drop at a venue, and repeated scans should not quietly count the same guest twice.</p></section>
+            <section><h4>Decision</h4><p>Provide two door paths—scan an entry code or check in from a name list. Queue offline actions for later sync; when an already-checked-in code is scanned again, show the original entry time.</p></section>
+            <section><h4>Evidence</h4><p>Offline outbox behavior, manual lookup, and duplicate-scan handling are documented in the project.</p></section>
+            <div class="case-proof dark-proof"><span>DOOR FLOW</span><strong>Find guest <i>→</i> Record entry <i>→</i> Sync when online</strong><div class="signal-art" aria-hidden="true"><b></b><b></b><b></b><i>OFFLINE QUEUE</i></div></div>
+          </div>
+        </article>
+
+        <article class="project-case reveal" id="modular-events">
+          <div class="case-heading">
+            <span class="case-count">03 / PRODUCT ARCHITECTURE</span>
+            <h3>Keep a simple RSVP<br><em>simple.</em></h3>
+            <div class="case-tags"><span>Modular features</span><span>Event lifecycle</span><span>UX states</span></div>
+          </div>
+          <div class="case-story">
+            <section><h4>Context</h4><p>Different events have different needs. A wedding may only need a shared invitation and replies; a company dinner may also need seating, meals, and door check-in.</p></section>
+            <section><h4>Constraint</h4><p>One event engine should support both cases without forcing every guest through irrelevant steps or treating event type as a fixed feature bundle.</p></section>
+            <section><h4>Decision</h4><p>Model hall, seating, meals, and door check-in as independent opt-ins. The guest flow should reflect the chosen configuration, with no leftover step when a capability is off.</p></section>
+            <section><h4>Evidence</h4><p>The project documents confirmation-only events and data-driven optional capabilities across its event flows.</p></section>
+            <div class="case-proof modular-proof"><span>COMPOSITION, NOT A CHECKLIST</span><strong>Invitation <i>+</i> chosen event capabilities</strong><div class="module-art" aria-hidden="true"><b>RSVP</b><i>+</i><b>Seating</b><i>+</i><b>Door</b></div></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="project-notes shell reveal">
+        <div><p class="eyebrow">Product capabilities</p><h2>Some details belong<br><em>in the product—not as case studies.</em></h2></div>
+        <p>English and Arabic are both first-class with RTL support. The product also includes a hall twin with 2D and on-tap 3D views, plus organizer and guest journeys. These are capabilities; they are not presented here as standalone case studies.</p>
+      </section>
+
+      <section class="project-links shell" id="project-links">
+        <div><p class="eyebrow">Keep exploring</p><h2>The project is<br><em>still in progress.</em></h2></div>
+        <div class="project-link-actions">
+          <a class="button button-primary" href="https://seat-invitation.vercel.app" target="_blank" rel="noreferrer">Try the live product <span>↗</span></a>
+          <a class="button button-dark" href="https://github.com/shadymoohamed82/seat-invitation" target="_blank" rel="noreferrer">Browse the source <span>↗</span></a>
+          <a class="text-link" href="./index.html">Back to portfolio <span>↑</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer shell">
+      <span>© 2026 Shady Mohamed</span><a href="#top">Back to top ↑</a>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>

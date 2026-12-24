@@ -4,13 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#090a0c" />
-    <meta name="description" content="Shady Mohamed — software engineer building thoughtful, high-scale digital products." />
-    <title>Shady Mohamed — Software Engineer</title>
+    <meta name="description" content="Personal portfolio of Shady Mohamed, a software engineer learning by building useful, reliable products." />
+    <title>Shady Mohamed — Software Engineer Portfolio</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23111214'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='monospace' font-size='20' fill='%23f1efe8'%3ESM%3C/text%3E%3C/svg%3E" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
 
     <header class="nav shell">
       <a class="brand" href="#top" aria-label="Go to top">
@@ -22,77 +23,52 @@
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="nav-status" href="https://github.com/shadymoohamed82" target="_blank" rel="noreferrer">
-        <span></span> Available for work
+      <a class="nav-status" href="https://seat-invitation.vercel.app" target="_blank" rel="noreferrer">
+        <span></span> Building Seat Invitation
       </a>
     </header>
 
     <main id="top">
       <section class="hero shell">
         <div class="hero-copy reveal">
-          <p class="eyebrow"><span>01</span> Software engineer</p>
-          <h1>I build digital products that <em>feel inevitable.</em></h1>
+          <p class="eyebrow"><span>01</span> Software engineer · Independent builder</p>
+          <h1>I’m Shady.<br><em>I build with intent.</em></h1>
           <p class="hero-summary">
-            Full-stack engineer focused on thoughtful interfaces,
-            reliable systems, and software that solves real problems.
+            I’m a software engineer learning by building real products.
+            Right now, I’m creating Seat Invitation and growing through the
+            engineering decisions behind it.
           </p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore selected work <span>↘</span></a>
-            <a class="text-link" href="https://github.com/shadymoohamed82" target="_blank" rel="noreferrer">GitHub profile <span>↗</span></a>
+            <a class="button button-primary" href="#work">See my work <span>↘</span></a>
+            <a class="text-link" href="#about">A little about me <span>↓</span></a>
           </div>
         </div>
 
-        <a class="hero-project reveal" href="https://seat-invitation.vercel.app" target="_blank" rel="noreferrer" aria-label="Open Seat Invitation live demo">
-          <div class="project-window">
-            <div class="window-bar">
-              <div class="window-dots"><span></span><span></span><span></span></div>
-              <div class="window-url">seat-invitation.vercel.app</div>
-            </div>
-            <div class="seat-preview">
-              <div class="preview-nav">
-                <span class="preview-brand">Invitation</span>
-                <span class="preview-menu">Guest · Hall · RSVP</span>
-              </div>
-              <div class="preview-stage">
-                <div class="preview-copy">
-                  <span class="preview-kicker">Your evening awaits</span>
-                  <strong>Amira<br>&amp; Karim</strong>
-                  <span class="preview-date">Saturday · 20:00</span>
-                </div>
-                <div class="seat-map" aria-hidden="true">
-                  <div class="map-hall"></div>
-                  <div class="seat-row row-one"></div>
-                  <div class="seat-row row-two"></div>
-                  <div class="seat-row row-three"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="hero-project-meta">
-            <div>
-              <span>Featured project</span>
-              <strong>Seat Invitation</strong>
-            </div>
-            <span class="arrow-circle">↗</span>
-          </div>
-        </a>
+        <div class="identity-art reveal" aria-label="Animated Shady Mohamed monogram">
+          <div class="identity-orbit orbit-outer"></div><div class="identity-orbit orbit-inner"></div>
+          <div class="identity-core"><span>SM</span><small>BUILD · LEARN · REPEAT</small></div>
+          <span class="identity-note note-top">SOFTWARE<br>ENGINEERING</span>
+          <span class="identity-note note-side">CURIOUS<br>BY DEFAULT</span>
+          <span class="identity-note note-bottom">CURRENTLY BUILDING<br><b>SEAT INVITATION</b></span>
+          <i class="identity-spark spark-one"></i><i class="identity-spark spark-two"></i>
+        </div>
       </section>
 
       <section class="ticker" aria-label="Core capabilities">
         <div class="ticker-track">
-          <span>Full-stack development</span><i>✦</i>
-          <span>Product engineering</span><i>✦</i>
-          <span>Real-time systems</span><i>✦</i>
-          <span>Bilingual experiences</span><i>✦</i>
-          <span>Full-stack development</span><i>✦</i>
-          <span>Product engineering</span><i>✦</i>
+          <span>Software engineering</span><i>✦</i>
+          <span>Product thinking</span><i>✦</i>
+          <span>Build · learn · improve</span><i>✦</i>
+          <span>Real-world systems</span><i>✦</i>
+          <span>Software engineering</span><i>✦</i>
+          <span>Product thinking</span><i>✦</i>
         </div>
       </section>
 
       <section class="work shell" id="work">
         <div class="section-heading reveal">
-          <p class="eyebrow"><span>02</span> Selected work</p>
-          <h2>A small set of projects.<br><em>Built with a lot of intent.</em></h2>
+          <p class="eyebrow"><span>02</span> Work · 01</p>
+          <h2>What I’m building now.<br><em>More projects to come.</em></h2>
         </div>
 
         <article class="case-study reveal">
@@ -112,13 +88,13 @@
                 </aside>
                 <div class="dashboard-main">
                   <div class="dash-top">
-                    <div><small>Wedding dinner</small><strong>Amira &amp; Karim</strong></div>
-                    <span class="live-pill">● Live</span>
+                    <div><small>Organizer workspace</small><strong>One event, one calm view</strong></div>
+                    <span class="live-pill">● Product</span>
                   </div>
                   <div class="dash-stats">
-                    <div><span>Confirmed</span><strong>184</strong></div>
-                    <div><span>Seats</span><strong>216</strong></div>
-                    <div><span>Checked in</span><strong>42</strong></div>
+                    <div><span>Guest replies</span><strong>RSVP</strong></div>
+                    <div><span>Hall</span><strong>Seats</strong></div>
+                    <div><span>Door</span><strong>Scan</strong></div>
                   </div>
                   <div class="dash-hall">
                     <div class="dash-hall-grid"></div>
@@ -129,13 +105,13 @@
             </div>
           </div>
           <div class="case-copy">
-            <div class="case-index">01 / 04</div>
-            <p class="case-type">Featured case study · Event operations</p>
+            <div class="case-index">THE FLAGSHIP</div>
+            <p class="case-type">Featured project · Event operations</p>
             <h3>Seat Invitation</h3>
             <p>
-              A bilingual event platform connecting hosts, guests,
-              venues, and door teams—from cinematic invitations to
-              live seat selection and offline check-in.
+              One event platform for hosts, guests, venues, and door teams.
+              A guest can simply RSVP—or opt into seating and check-in when
+              the organizer needs them.
             </p>
             <div class="case-metrics">
               <div><strong>24-way</strong><span>Concurrency proof</span></div>
@@ -143,112 +119,173 @@
               <div><strong>3</strong><span>User journeys</span></div>
             </div>
             <ul class="tech-list" aria-label="Technologies used">
-              <li>Next.js</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li><li>Three.js</li>
+              <li>Next.js</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li><li>Playwright</li>
             </ul>
             <div class="case-actions">
-              <a class="button button-dark" href="https://seat-invitation.vercel.app" target="_blank" rel="noreferrer">View live product <span>↗</span></a>
-              <a class="text-link" href="https://github.com/shadymoohamed82/seat-invitation" target="_blank" rel="noreferrer">Source code <span>↗</span></a>
+              <a class="button button-dark" href="https://seat-invitation.vercel.app" target="_blank" rel="noreferrer">Try the live product <span>↗</span></a>
+              <a class="text-link" href="seat-invitation.html">Project details &amp; case studies <span>↗</span></a>
             </div>
           </div>
         </article>
 
-        <div class="project-grid">
+        <a class="project-next" href="seat-invitation.html"><span><b>Seat Invitation</b><small>My current project · three engineering case studies</small></span><strong>Explore the project <i>↗</i></strong></a>
+        <div class="project-grid case-grid" hidden>
           <article class="project-card reveal">
-            <a class="card-preview preview-ai" href="https://github.com/shadymoohamed82/Understand-Anything" target="_blank" rel="noreferrer">
+            <a class="card-preview preview-ai" href="#case-booking" aria-label="Read the seat booking case study">
               <div class="card-browser-top"><span></span><span></span><span></span></div>
-              <div class="graph-preview" aria-hidden="true">
-                <span class="node node-a">Code</span>
-                <span class="node node-b">Graph</span>
-                <span class="node node-c">AI</span>
+              <div class="graph-preview booking-preview" aria-hidden="true">
+                <span class="node node-a">Hold</span><span class="node node-b">Confirm</span><span class="node node-c">One seat</span>
                 <i class="line line-a"></i><i class="line line-b"></i>
               </div>
-              <span class="preview-arrow">↗</span>
+              <span class="preview-arrow">↓</span>
             </a>
             <div class="card-meta">
-              <p>AI · Developer tools</p>
-              <h3>Understand Anything</h3>
-              <span>Interactive code knowledge graphs with search and AI-assisted exploration.</span>
-              <div><a href="https://github.com/shadymoohamed82/Understand-Anything" target="_blank" rel="noreferrer">View project ↗</a></div>
+              <p>Case study 01 · Booking integrity</p><h3>A fair seat, even under pressure</h3>
+              <span>How temporary holds and atomic booking protect a seat from being confirmed twice.</span>
+              <div><a href="#case-booking">Read the case study ↓</a></div>
             </div>
           </article>
-
           <article class="project-card reveal">
-            <a class="card-preview preview-orchestrator" href="https://github.com/shadymoohamed82/cli-agent-orchestrator" target="_blank" rel="noreferrer">
+            <a class="card-preview preview-orchestrator" href="#case-door" aria-label="Read the event day door operations case study">
               <div class="card-browser-top"><span></span><span></span><span></span></div>
               <div class="terminal-preview" aria-hidden="true">
-                <div><b>$</b> orchestrate --agents claude,codex</div>
-                <div><span>✓</span> workspace isolated</div>
-                <div><span>✓</span> sessions coordinated</div>
-                <div><span>→</span> task running in tmux</div>
+                <div><b>DOOR MODE</b></div><div><span>✓</span> Scan entry code</div>
+                <div><span>✓</span> Check in by name</div><div><span>→</span> Sync when online</div>
               </div>
-              <span class="preview-arrow">↗</span>
+              <span class="preview-arrow">↓</span>
             </a>
             <div class="card-meta">
-              <p>AI · Developer infrastructure</p>
-              <h3>CLI Agent Orchestrator</h3>
-              <span>Coordinates coding agents in isolated tmux sessions for parallel workflows.</span>
-              <div><a href="https://github.com/shadymoohamed82/cli-agent-orchestrator" target="_blank" rel="noreferrer">View project ↗</a></div>
+              <p>Case study 02 · Event-day resilience</p><h3>The door still works offline</h3>
+              <span>A focused check-in flow for scanning or searching guests, with an outbox for reconnection.</span>
+              <div><a href="#case-door">Read the case study ↓</a></div>
             </div>
           </article>
-
           <article class="project-card reveal">
-            <a class="card-preview preview-commerce" href="https://github.com/shadymoohamed82/E-commerce" target="_blank" rel="noreferrer">
+            <a class="card-preview preview-commerce" href="#case-journeys" aria-label="Read the distinct user journeys case study">
               <div class="card-browser-top"><span></span><span></span><span></span></div>
-              <div class="commerce-preview" aria-hidden="true">
-                <div class="product-object"></div>
+              <div class="commerce-preview journey-preview" aria-hidden="true">
+                <div class="journey-orbit"><span>Guest</span><span>Host</span><span>Door team</span></div>
                 <div class="commerce-lines"><span></span><span></span><span></span></div>
               </div>
-              <span class="preview-arrow">↗</span>
+              <span class="preview-arrow">↓</span>
             </a>
             <div class="card-meta">
-              <p>Full-stack · Commerce</p>
-              <h3>E-commerce Platform</h3>
-              <span>A practical storefront demonstrating product, user, and backend commerce flows.</span>
-              <div><a href="https://github.com/shadymoohamed82/E-commerce" target="_blank" rel="noreferrer">View project ↗</a></div>
+              <p>Case study 03 · Product architecture</p><h3>Three people, three clear journeys</h3>
+              <span>Separating what a guest, organizer, and door team each need from the same event system.</span>
+              <div><a href="#case-journeys">Read the case study ↓</a></div>
             </div>
           </article>
-
           <article class="project-card reveal">
-            <a class="card-preview preview-security" href="https://github.com/shadymoohamed82/iFixAi" target="_blank" rel="noreferrer">
+            <a class="card-preview preview-security" href="#case-bilingual" aria-label="Read the bilingual and RTL design case study">
               <div class="card-browser-top"><span></span><span></span><span></span></div>
-              <div class="audit-preview" aria-hidden="true">
-                <div class="audit-ring"><strong>94</strong><span>audit</span></div>
+              <div class="audit-preview language-preview" aria-hidden="true">
+                <div class="audit-ring"><strong>ع</strong><span>English · Arabic</span></div>
                 <div class="audit-bars"><i></i><i></i><i></i><i></i></div>
               </div>
-              <span class="preview-arrow">↗</span>
+              <span class="preview-arrow">↓</span>
             </a>
             <div class="card-meta">
-              <p>AI · Agent auditing</p>
-              <h3>iFixAi</h3>
-              <span>Independent auditing framework for verifying whether AI agents do what they should.</span>
-              <div><a href="https://github.com/shadymoohamed82/iFixAi" target="_blank" rel="noreferrer">View project ↗</a></div>
+              <p>Case study 04 · Inclusive interaction</p><h3>Arabic isn’t just translated English</h3>
+              <span>Building English and Arabic as first-class interfaces, including right-to-left layout.</span>
+              <div><a href="#case-bilingual">Read the case study ↓</a></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <a class="card-preview preview-modules" href="#case-modules" aria-label="Read the modular event setup case study">
+              <div class="card-browser-top"><span></span><span></span><span></span></div>
+              <div class="module-preview" aria-hidden="true"><span>RSVP</span><b>+</b><span>Seating</span><b>+</b><span>Door</span></div>
+              <span class="preview-arrow">↓</span>
+            </a>
+            <div class="card-meta">
+              <p>Case study 05 · Flexible product design</p><h3>Only show what this event needs</h3>
+              <span>Making seating, meals, and door check-in independent options—not required steps for every occasion.</span>
+              <div><a href="#case-modules">Read the case study ↓</a></div>
             </div>
           </article>
         </div>
+      </section>
+
+      <section class="deep-cases shell" aria-label="Case study details" hidden>
+        <article class="deep-case reveal" id="case-booking">
+          <div class="deep-number">01 <span>Booking integrity</span></div>
+          <div class="deep-content">
+            <p class="eyebrow">The problem</p>
+            <h3>Two guests want the same seat.<br><em>Only one can get it.</em></h3>
+            <p>Seat selection is a race condition disguised as a UI. A seat can look available to two guests at once, especially when many people choose together.</p>
+            <div class="decision"><span>Engineering decision</span><p>Use a short hold, then confirm and book atomically. Keep the final decision in the booking operation rather than trusting a stale screen.</p></div>
+            <div class="evidence"><b>Evidence</b><span>Repository documents a 24-way concurrent booking proof.</span></div>
+          </div>
+          <div class="case-art booking-art" aria-hidden="true"><div class="art-table"></div><span class="art-seat s1"></span><span class="art-seat s2"></span><span class="art-seat s3"></span><span class="art-seat s4"></span><span class="art-seat s5"></span><span class="art-seat s6"></span><span class="art-pulse">LOCKED<br><b>ONE SEAT</b></span></div>
+        </article>
+        <article class="deep-case reverse reveal" id="case-door">
+          <div class="deep-number">02 <span>Event-day resilience</span></div>
+          <div class="deep-content">
+            <p class="eyebrow">The problem</p>
+            <h3>Doors open.<br><em>Wi-Fi doesn’t cooperate.</em></h3>
+            <p>Check-in happens under time pressure. The door team needs a direct workflow and a useful fallback when the connection drops.</p>
+            <div class="decision"><span>Engineering decision</span><p>Support code scanning or a name-list check-in. Queue door updates in an offline outbox, then sync when connectivity returns. A repeat scan shows the original check-in.</p></div>
+            <div class="evidence"><b>Evidence</b><span>Offline outbox, name lookup, and duplicate-scan behavior are documented product features.</span></div>
+          </div>
+          <div class="case-art door-art" aria-hidden="true"><div class="scan-frame"><span></span><span></span><span></span><span></span><b>ENTRY VERIFIED</b></div><div class="sync-lines"><i></i><i></i><i></i><strong>OUTBOX · SYNC READY</strong></div></div>
+        </article>
+        <article class="deep-case reveal" id="case-journeys">
+          <div class="deep-number">03 <span>Three user journeys</span></div>
+          <div class="deep-content">
+            <p class="eyebrow">The problem</p>
+            <h3>One event has different jobs<br><em>for different people.</em></h3>
+            <p>A guest should not have to think like a host. A door team should not need the organizer’s entire workspace to check someone in.</p>
+            <div class="decision"><span>Engineering decision</span><p>Give each role a distinct path: a no-account guest link, an organizer workspace for planning, and a focused door runtime for event night.</p></div>
+            <div class="evidence"><b>Evidence</b><span>Guest, host, and door team journeys are described in the project documentation.</span></div>
+          </div>
+          <div class="case-art journeys-art" aria-hidden="true"><div><i>01</i><b>Guest</b><span>Open · Reply</span></div><div><i>02</i><b>Organizer</b><span>Plan · Manage</span></div><div><i>03</i><b>Door team</b><span>Find · Check in</span></div></div>
+        </article>
+        <article class="deep-case reverse reveal" id="case-bilingual">
+          <div class="deep-number">04 <span>English + Arabic</span></div>
+          <div class="deep-content">
+            <p class="eyebrow">The problem</p>
+            <h3>Localization changes the layout,<br><em>not just the words.</em></h3>
+            <p>Arabic interfaces need right-to-left direction and layout decisions that feel intentional. Treating translation as a late content swap leaves the experience incomplete.</p>
+            <div class="decision"><span>Engineering decision</span><p>Design English and Arabic as first-class experiences, with full RTL support and language-pure interface copy.</p></div>
+            <div class="evidence"><b>Evidence</b><span>The app documents bilingual English/Arabic UI and full RTL support.</span></div>
+          </div>
+          <div class="case-art bilingual-art" aria-hidden="true"><span class="english-card">A night<br>to remember<small>EN · LEFT TO RIGHT</small></span><span class="arabic-card" dir="rtl">ليلة<br>لا تُنسى<small>AR · RIGHT TO LEFT</small></span></div>
+        </article>
+        <article class="deep-case reveal" id="case-modules">
+          <div class="deep-number">05 <span>Modular by default</span></div>
+          <div class="deep-content">
+            <p class="eyebrow">The problem</p>
+            <h3>A simple RSVP should stay<br><em>simple.</em></h3>
+            <p>Not every occasion needs a floor plan, meal selection, or door QR. Requiring every feature adds steps without helping every host.</p>
+            <div class="decision"><span>Engineering decision</span><p>Make seating, meals, and door check-in independent opt-ins. If an event turns a feature off, its flow should not leave a ghost step behind.</p></div>
+            <div class="evidence"><b>Evidence</b><span>Confirmation-only events are supported; each optional capability is data-driven.</span></div>
+          </div>
+          <div class="case-art modules-art" aria-hidden="true"><div class="module-base">INVITATION <b>✓</b></div><div class="module-option">SEATING <b>+</b></div><div class="module-option">MEALS <b>+</b></div><div class="module-option">DOOR <b>+</b></div></div>
+        </article>
       </section>
 
       <section class="about" id="about">
         <div class="shell about-grid">
           <div class="section-heading reveal">
             <p class="eyebrow"><span>03</span> About</p>
-            <h2>Engineer by craft.<br><em>Product thinker by choice.</em></h2>
+            <h2>About me.<br><em>And how I work.</em></h2>
           </div>
           <div class="about-copy reveal">
             <p>
-              I enjoy the space where complex systems meet clear experiences.
-              My work combines interface craft, backend engineering, and
-              practical product thinking.
+              I’m Shady Mohamed, a software engineer who learns by taking
+              on real problems and building through the details. I care
+              about understanding the people using a product as much as
+              how the system works underneath.
             </p>
             <p>
-              I’m especially interested in tools that reduce friction,
-              event platforms, AI-assisted workflows, and products that
-              need to work reliably for real people.
+              Seat Invitation is my current featured project—not my whole
+              portfolio. I plan to keep building, and I’ll add each new
+              project here with the work and learning behind it.
             </p>
             <div class="skills">
-              <div><span>Frontend</span><p>React · Next.js · TypeScript · Tailwind</p></div>
-              <div><span>Backend</span><p>Node.js · Python · PostgreSQL · REST</p></div>
-              <div><span>Systems</span><p>Vitest · Playwright · CI/CD · Docker</p></div>
-              <div><span>Emerging</span><p>AI SDK · Three.js · Agent tooling</p></div>
+              <div><span>Product UI</span><p>React · Next.js · TypeScript · Tailwind</p></div>
+              <div><span>Backend</span><p>PostgreSQL · SQLite · Zod · API design</p></div>
+              <div><span>Quality</span><p>Vitest · Playwright · concurrency tests</p></div>
+              <div><span>Interaction</span><p>English / Arabic · RTL · 2D / 3D hall views</p></div>
             </div>
           </div>
         </div>
@@ -257,9 +294,9 @@
       <section class="contact shell" id="contact">
         <div class="contact-card reveal">
           <p class="eyebrow"><span>04</span> Contact</p>
-          <h2>Have a meaningful problem?<br><em>Let’s build the answer.</em></h2>
+          <h2>Let’s connect.<br><em>I’m ready for what’s next.</em></h2>
           <div class="contact-links">
-            <a class="button button-primary" href="https://github.com/shadymoohamed82" target="_blank" rel="noreferrer">Start a conversation <span>↗</span></a>
+            <a class="button button-primary" href="https://github.com/shadymoohamed82" target="_blank" rel="noreferrer">Find me on GitHub <span>↗</span></a>
             <a class="text-link" href="https://github.com/shadymoohamed82" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
             <a class="text-link" href="https://github.com/shadymoohamed82?tab=repositories" target="_blank" rel="noreferrer">Repositories <span>↗</span></a>
           </div>

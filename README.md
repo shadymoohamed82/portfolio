@@ -1,14 +1,8 @@
 # Shady Mohamed — Portfolio
 
-A bold, recruiter-focused software engineering portfolio featuring selected work and a detailed flagship project.
+A personal software engineering portfolio with Seat Invitation as my current featured project. Its case studies explore booking integrity, event-day check-in, and modular event architecture. Arabic RTL and user journeys are described as product capabilities—not standalone case studies.
 
-## Projects highlighted
-
-- Seat Invitation — event operations platform
-- Understand Anything — AI code knowledge graphs
-- CLI Agent Orchestrator — multi-agent development infrastructure
-- E-commerce Platform — full-stack commerce application
-- iFixAi — AI agent auditing framework
+The portfolio home presents Seat Invitation as one project. Its dedicated project page contains three deeper engineering case studies; language support and other capabilities are described as product capabilities, not case studies.
 
 ## Run locally
 
