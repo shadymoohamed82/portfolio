@@ -2,6 +2,10 @@ const reveals = document.querySelectorAll(".reveal");
 const progress = document.querySelector(".scroll-progress");
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+document.querySelectorAll("[data-current-year]").forEach((element) => {
+  element.textContent = String(new Date().getFullYear());
+});
+
 const observer = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
